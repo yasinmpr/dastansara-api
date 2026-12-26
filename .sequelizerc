@@ -1,0 +1,9 @@
+import path from "node:path";
+
+const options = {
+    config: path.resolve("sequelize-cli.config.cjs"),
+    "migrations-path": path.resolve("src", "database", "migrations"),
+    "seeders-path": path.resolve("src", "database", "seeders"),
+};
+
+export { options as "module.exports" };
